@@ -5,6 +5,7 @@
 Chrome でしか動作しません。
 
 [ここから](Results)
+[Results]()
 
 - 犬
 - ねこ
